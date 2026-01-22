@@ -136,8 +136,8 @@
   .checkbox-group label {
     margin: 0;
     font-size: 14px;
-    color: #555;
-    margin-top:5px
+    color: #555555;
+    margin-top: 5px
   }
 
 .button-container {
@@ -177,7 +177,7 @@
 input.ng-invalid.ng-touched,
 select.ng-invalid.ng-touched {
   border: 1px solid #e74c3c; /* red */
-  background-color: #fdecea; /* light red */
+  background-color: #ffe8e; /* light red */
 }
 
 input,
@@ -190,18 +190,18 @@ select {
 form.ng-submitted input.ng-invalid,
 form.ng-submitted select.ng-invalid {
   border: 1px solid #e74c3c;
-  background-color: #fdecea;
+  background-color: #ffe8e;
 }
 
 .form-group:has(input.ng-invalid.ng-touched) label,
 .form-group:has(select.ng-invalid.ng-touched) label,
 form.ng-submitted .form-group:has(input.ng-invalid) label,
 form.ng-submitted .form-group:has(select.ng-invalid) label {
-  color: #e74c3c;
+  color: #a93a44;
 }
 
 /* Default label color */
 .form-group label {
-  color: #333;
+  color: #555555;
 }
 
