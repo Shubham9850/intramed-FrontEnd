@@ -1,27 +1,124 @@
-# IntramedUi
+# IntraMed Frontend Application
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 16.2.16.
+## 📌 Overview
+This is the **Frontend application** for the IntraMed system, built using **Angular**.  
+It provides **Login** and **Registration** functionality with client-side validation only.  
+No backend authentication or authorization is required.
 
-## Development server
+---
 
-Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The application will automatically reload if you change any of the source files.
+## 🛠️ Prerequisites
+Make sure the following are installed on your system:
 
-## Code scaffolding
+- **Node.js** (v16 or higher recommended)
+- **npm** (comes with Node.js)
+- **Angular CLI**
+  ```bash
+  npm install -g @angular/cli
+  ```
 
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
+---
 
-## Build
+## 🚀 Setup Instructions
 
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory.
+1. **Clone the repository**
+   ```bash
+   git clone <repository-url>
+   cd intramed-frontend
+   ```
 
-## Running unit tests
+2. **Install dependencies**
+   ```bash
+   npm install
+   ```
 
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
+3. **Run the application**
+   ```bash
+   ng serve
+   ```
 
-## Running end-to-end tests
+4. **Open in browser**
+   ```
+   http://localhost:4200
+   ```
 
-Run `ng e2e` to execute the end-to-end tests via a platform of your choice. To use this command, you need to first add a package that implements end-to-end testing capabilities.
+---
 
-## Further help
+## 🔐 Login Functionality
 
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.io/cli) page.
+- The application uses a **single generic password** for all users.
+- **No backend authentication** is performed.
+- Password is **case-sensitive**.
+
+### ✅ Login Credentials
+```
+Password: IntraMed@123
+```
+
+### 🔄 Login Flow
+1. Password is validated on the frontend
+2. On successful login:
+   - User is redirected to **Login Successful** screen
+3. On failure:
+   - User remains on login screen with validation feedback
+
+---
+
+## 📝 Registration Forms
+
+The Registration module collects user contact information using a **multi-step form**.
+
+### Features
+- Template-driven Angular forms
+- Required field validation
+- Email and Confirm Email matching
+- Visual validation feedback (red highlight on invalid fields)
+- Step-based navigation (Register → Submit Info → Complete)
+
+### Fields Collected
+- First Name
+- Last Name
+- State
+- Email
+- Confirm Email
+- Newsletter Subscription (optional)
+
+> ⚠️ Validation is handled entirely on the frontend.  
+> No backend persistence is required unless integrated later.
+
+---
+
+## 🎨 UI & Validation
+- Required fields are highlighted in **red**
+- Labels turn red when fields are invalid
+- No validation error messages are shown
+- Clean and user-friendly UX
+
+---
+
+## 📂 Project Structure (High Level)
+```
+src/
+ └── app/
+     ├── login/
+	 ├──login successfull/
+     ├── register/
+     ├── services/
+     └── shared/
+```
+
+---
+
+## 📌 Notes
+- This application is intended for **demo / internal use**
+- Backend APIs are integrated and for now regestration api is working propery but for Email You need to do some configuration like adding 
+credentials to appsettings.json- Right now I have commented the email functionality to work application without error.
+- Authentication logic can be extended easily
+
+---
+
+## 📞 Support
+For questions or enhancements, please contact the development team.
+
+---
+**IntraMed Frontend Application**
