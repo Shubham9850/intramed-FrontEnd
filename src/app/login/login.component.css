@@ -1,0 +1,32 @@
+p, label {
+  color: black;
+}
+
+.login-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 80px;
+}
+
+.login-box {
+  background: #fff;
+  padding: 25px;
+  width: 550px;
+  border-radius: 6px;
+  box-shadow: 0 0 10px rgba(0,0,0,.15);
+}
+
+.login-btn {
+  margin-top: 15px;
+  background-color: #1f6d8c;
+  color: white;
+  border: none;
+  padding: 8px 18px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.error {
+  color: red;
+  margin-top: 10px;
+}

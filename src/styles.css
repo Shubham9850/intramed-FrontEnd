@@ -1,1 +1,40 @@
 /* You can add global styles to this file, and also import other style files */
+body {
+  font-family: Arial;
+  background: #dedede;
+  color: #dedede;
+}
+
+.header {
+  background: #2988b5;
+  color: white;
+  padding: 15px;
+  text-align: center;
+}
+
+.card {
+  background: #fff;
+  width: 450px;
+  margin: 40px auto;
+  padding: 25px;
+  border-radius: 4px;
+}
+
+input, select {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+}
+
+button {
+  background: #1b5875;
+  color: white;
+  padding: 10px;
+  border: none;
+  float: right;
+}
+
+.error {
+  border: 1px solid #a93a44;
+  background: #ffe8e8;
+}
